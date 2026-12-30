@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Room Booking</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 650px;
+    background-color: white;
+    padding: 25px 30px;
+    border-top: 5px solid #91451f;
+    border-radius: 5px;
+}
+
+h2 {
+    text-align: center;
+    color: #633d2d;
+    margin-bottom: 20px;
+}
+
+fieldset {
+    border: 1px solid #c9ceca;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+legend {
+    font-weight: bold;
+    color: #555;
+    padding: 0 5px;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    background-color: #f8fbf8;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border: 2px solid #648b78;
+}
+
+.error {
+    border: 1px solid #c47d7d;
+    background-color: #fffafa;
+}
+
+small {
+    color: #9b7777;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.room {
+    margin-top: 5px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    background-color: #91451f;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #713416;
+}
+
+.reset {
+    background-color: #e5e5df;
+    color: #333;
+}
+
+.reset:hover {
+    background-color: #d0d0ca;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Hotel Room Booking</h2>
+
+    <form>
+
+        <fieldset>
+            <legend>Guest Details</legend>
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" value="priyanshu barnwal">
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" value="barnwalp545@gmail.com">
+                </div>
+
+            </div>
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label>PIN Code</label>
+                    <input type="text" value="1100" class="error">
+                    <small>PIN code must have 6 digits</small>
+                </div>
+
+                <div class="form-group">
+                    <label>Number of Guests</label>
+                    <input type="number" value="9" class="error">
+                    <small>Choose between 1 and 6 guests</small>
+                </div>
+
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Stay Details</legend>
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label>Check-in Date</label>
+                    <input type="date" value="2027-10-03">
+                </div>
+
+                <div class="form-group">
+                    <label>Check-out Date</label>
+                    <input type="date" value="2027-12-03">
+                </div>
+
+            </div>
+
+            <div class="form-group room">
+                <label>Room Type</label>
+
+                <select>
+                    <option value="">-- Select a room --</option>
+                    <option>Single Room</option>
+                    <option>Double Room</option>
+                    <option>Deluxe Room</option>
+                    <option>Suite Room</option>
+                </select>
+            </div>
+
+        </fieldset>
+
+        <div class="buttons">
+            <button type="submit">Book Now</button>
+            <button type="reset" class="reset">Reset</button>
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>
