@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semantic HTML Page Layout</title>
+  <style>
+body { font-family: Arial, sans-serif; line-height: 1.6; margin: 24px; color: #222; }
+img, video, iframe { max-width: 100%; }
+input, select, textarea, button { font: inherit; }
+body { margin: 0; font-family: Arial, sans-serif; }
+header, footer { background: #eeeeee; padding: 16px; }
+nav { padding: 12px 16px; background: #dddddd; }
+main { padding: 16px; }
+aside { border-left: 3px solid #888; padding-left: 12px; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Student Learning Portal</h1>
+  <p>Learn something new every day.</p>
+</header>
+<nav aria-label="Main navigation">
+  <a href="#home">Home</a> |
+  <a href="#courses">Courses</a> |
+  <a href="#contact">Contact</a>
+</nav>
+<main id="home">
+  <section id="courses">
+    <h2>Our Courses</h2>
+    <p>Explore HTML, CSS and programming fundamentals.</p>
+  </section>
+  <aside>
+    <h2>Notice</h2>
+    <p>New lessons are added every week.</p>
+  </aside>
+</main>
+<footer id="contact"><p>Contact: student@example.com</p></footer>
+</body>
+</html>
