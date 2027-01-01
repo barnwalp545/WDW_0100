@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone - E-Commerce Project</title>
+    <link rel="stylesheet" href="index.css">
+    <!-- Icons ke liye Font Awesome CDN (optional, internet se load hota hai) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVBAR -->
+    <header>
+        <div class="navbar">
+            <!-- Logo -->
+            <div class="nav-logo border">
+                <a href="#" class="logo">amazon<span>.in</span></a>
+            </div>
+
+            <!-- Address -->
+            <div class="nav-address border">
+                <p class="add-first">Deliver to</p>
+                <div class="add-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="add-second">Ghaziabad 201009</p>
+                </div>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="nav-search">
+                <select class="search-select">
+                    <option>All</option>
+                    <option>Electronics</option>
+                    <option>Fashion</option>
+                    <option>Books</option>
+                    <option>Home & Kitchen</option>
+                </select>
+                <input type="text" placeholder="Search Amazon.in" class="search-input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+
+            <!-- Account -->
+            <div class="nav-signin border">
+                <p><span>Hello, sign in</span></p>
+                <p class="nav-second">Account & Lists</p>
+            </div>
+
+            <!-- Returns -->
+            <div class="nav-return border">
+                <p><span>Returns</span></p>
+                <p class="nav-second">& Orders</p>
+            </div>
+
+            <!-- Cart -->
+            <div class="nav-cart border">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span>Cart</span>
+            </div>
+        </div>
+
+        <!-- Secondary Panel -->
+        <div class="panel">
+            <div class="panel-all border">
+                <i class="fa-solid fa-bars"></i>
+                All
+            </div>
+            <div class="panel-ops">
+                <a href="#" class="border">Today's Deals</a>
+                <a href="#" class="border">Customer Service</a>
+                <a href="#" class="border">Registry</a>
+                <a href="#" class="border">Gift Cards</a>
+                <a href="#" class="border">Sell</a>
+                <a href="#" class="border">Mobiles</a>
+                <a href="#" class="border">Electronics</a>
+            </div>
+            <div class="panel-deals border">
+                Shop deals in Electronics
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO BANNER -->
+    <section class="hero-section">
+        <div class="hero-msg">
+            <p>You are on amazon.in. You can also shop on Amazon India for millions of products with fast local delivery. <a href="#">Click here to explore deals</a></p>
+        </div>
+    </section>
+
+    <!-- SHOPPING CATEGORIES GRID -->
+    <main class="shop-section">
+        <!-- Box 1 -->
+        <div class="box">
+            <div class="box-content">
+                <h2>Electronics & Gadgets</h2>
+                <div class="box-img" style="background-image: url('https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&q=80');"></div>
+                <p class="deal-tag">Up to 40% off</p>
+                <a href="#">See more</a>
+            </div>
+        </div>
+
+        <!-- Box 2 -->
+        <div class="box">
+            <div class="box-content">
+                <h2>Fashion & Footwear</h2>
+                <div class="box-img" style="background-image: url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&q=80');"></div>
+                <p class="deal-tag">Starting ₹799</p>
+                <a href="#">Shop now</a>
+            </div>
+        </div>
+
+        <!-- Box 3 -->
+        <div class="box">
+            <div class="box-content">
+                <h2>Home & Kitchen</h2>
+                <div class="box-img" style="background-image: url('https://images.unsplash.com/photo-1556911220-bff31c812dba?w=500&q=80');"></div>
+                <p class="deal-tag">Min 30% off</p>
+                <a href="#">Explore more</a>
+            </div>
+        </div>
+
+        <!-- Box 4 -->
+        <div class="box">
+            <div class="box-content">
+                <h2>Smartwatches & Audio</h2>
+                <div class="box-img" style="background-image: url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&q=80');"></div>
+                <p class="deal-tag">Deal of the Day</p>
+                <a href="#">See all offers</a>
+            </div>
+        </div>
+
+        <!-- Box 5 -->
+        <div class="box">
+            <div class="box-content">
+                <h2>Laptops & Accessories</h2>
+                <div class="box-img" style="background-image: url('https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500&q=80');"></div>
+                <p class="deal-tag">No Cost EMI</p>
+                <a href="#">See more</a>
+            </div>
+        </div>
+
+        <!-- Box 6 -->
+        <div class="box">
+            <div class="box-content">
+                <h2>Beauty & Personal Care</h2>
+                <div class="box-img" style="background-image: url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500&q=80');"></div>
+                <p class="deal-tag">Up to 50% off</p>
+                <a href="#">Shop now</a>
+            </div>
+        </div>
+
+        <!-- Box 7 -->
+        <div class="box">
+            <div class="box-content">
+                <h2>Books & Stationery</h2>
+                <div class="box-img" style="background-image: url('https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500&q=80');"></div>
+                <p class="deal-tag">Bestsellers</p>
+                <a href="#">Browse books</a>
+            </div>
+        </div>
+
+        <!-- Box 8 -->
+        <div class="box">
+            <div class="box-content">
+                <h2>Sports & Fitness</h2>
+                <div class="box-img" style="background-image: url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500&q=80');"></div>
+                <p class="deal-tag">Starting ₹299</p>
+                <a href="#">See more</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="#" class="foot-panel1">Back to Top</a>
+
+        <div class="foot-panel2">
+            <ul>
+                <p>Get to Know Us</p>
+                <a href="#">Careers</a>
+                <a href="#">Blog</a>
+                <a href="#">About Amazon</a>
+                <a href="#">Investor Relations</a>
+                <a href="#">Amazon Devices</a>
+            </ul>
+            <ul>
+                <p>Connect with Us</p>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+            </ul>
+            <ul>
+                <p>Make Money with Us</p>
+                <a href="#">Sell on Amazon</a>
+                <a href="#">Become an Affiliate</a>
+                <a href="#">Advertise Your Products</a>
+                <a href="#">Amazon Pay on Merchants</a>
+            </ul>
+            <ul>
+                <p>Let Us Help You</p>
+                <a href="#">Your Account</a>
+                <a href="#">Returns Centre</a>
+                <a href="#">100% Purchase Protection</a>
+                <a href="#">Amazon App Download</a>
+                <a href="#">Help</a>
+            </ul>
+        </div>
+
+        <div class="foot-panel3">
+            <div class="logo-foot">amazon<span>.in</span></div>
+        </div>
+
+        <div class="foot-panel4">
+            <div class="pages">
+                <a href="#">Conditions of Use</a>
+                <a href="#">Privacy Notice</a>
+                <a href="#">Your Ads Privacy Choices</a>
+            </div>
+            <div class="copyright">
+                © 2027, Amazon Clone Project (HTML & CSS Only)
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

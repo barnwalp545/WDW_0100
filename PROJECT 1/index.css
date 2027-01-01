@@ -1,0 +1,394 @@
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #e2e7e6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Hover Border Utility */
+.border {
+    border: 1.5px solid transparent;
+    padding: 4px 6px;
+    border-radius: 2px;
+}
+
+.border:hover {
+    border: 1.5px solid #ffffff;
+}
+
+/* NAVBAR */
+.navbar {
+    height: 60px;
+    background-color: #0f1111;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 0 10px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #febd68;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+/* Address */
+.add-first {
+    color: #cccccc;
+    font-size: 0.75rem;
+    margin-left: 15px;
+}
+
+.add-second {
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-left: 4px;
+}
+
+.add-icon {
+    display: flex;
+    align-items: center;
+}
+
+/* Search Bar */
+.nav-search {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #febd68;
+    width: 45%;
+    min-width: 280px;
+    height: 40px;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.nav-search:hover {
+    outline: 2px solid #f3a847;
+}
+
+.search-select {
+    background-color: #f3f3f3;
+    width: 60px;
+    text-align: center;
+    border: none;
+    outline: none;
+    color: #0f1111;
+    font-size: 0.8rem;
+}
+
+.search-input {
+    width: 100%;
+    font-size: 0.95rem;
+    border: none;
+    outline: none;
+    padding: 0 10px;
+}
+
+.search-icon {
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.1rem;
+    color: #0f1111;
+    cursor: pointer;
+}
+
+/* Account & Returns */
+.nav-signin span,
+.nav-return span {
+    font-size: 0.72rem;
+    color: #cccccc;
+}
+
+.nav-second {
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+/* Cart */
+.nav-cart {
+    font-size: 0.85rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.nav-cart i {
+    font-size: 1.5rem;
+}
+
+/* Secondary Panel */
+.panel {
+    height: 40px;
+    background-color: #222f3d;
+    display: flex;
+    color: #ffffff;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    font-size: 0.85rem;
+}
+
+.panel-all {
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.panel-ops {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.panel-deals {
+    font-weight: 700;
+}
+
+/* HERO SECTION */
+.hero-section {
+    background-image: linear-gradient(to bottom, rgba(15, 17, 17, 0.2), rgba(226, 231, 230, 1)),
+                      url('https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=1600&q=80');
+    height: 320px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 25px;
+}
+
+.hero-msg {
+    background-color: #f5f6f6;
+    color: #0f1111;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.88rem;
+    width: 92%;
+    padding: 8px 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.hero-msg a {
+    color: #007185;
+    font-weight: 600;
+}
+
+.hero-msg a:hover {
+    text-decoration: underline;
+    color: #c7511f;
+}
+
+/* SHOP SECTION */
+.shop-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    padding: 15px 10px 30px;
+    gap: 15px;
+}
+
+.box {
+    width: 23%;
+    min-width: 250px;
+    background-color: #ffffff;
+    padding: 20px 15px;
+    border-radius: 3px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.box-content h2 {
+    font-size: 1.15rem;
+    color: #0f1111;
+    margin-bottom: 12px;
+}
+
+.box-img {
+    height: 230px;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 12px;
+    border-radius: 2px;
+}
+
+.deal-tag {
+    display: inline-block;
+    background-color: #cc0c39;
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 6px;
+    border-radius: 2px;
+    margin-bottom: 8px;
+}
+
+.box-content a {
+    display: block;
+    color: #007185;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.box-content a:hover {
+    color: #c7511f;
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 15px;
+}
+
+.foot-panel1 {
+    background-color: #37475a;
+    color: #ffffff;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.foot-panel1:hover {
+    background-color: #485769;
+}
+
+.foot-panel2 {
+    background-color: #222f3d;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    padding: 35px 20px;
+    gap: 20px;
+}
+
+.foot-panel2 ul {
+    min-width: 160px;
+}
+
+.foot-panel2 ul p {
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+}
+
+.foot-panel2 ul a {
+    display: block;
+    font-size: 0.82rem;
+    margin-top: 8px;
+    color: #dddddd;
+}
+
+.foot-panel2 ul a:hover {
+    text-decoration: underline;
+}
+
+.foot-panel3 {
+    background-color: #222f3d;
+    color: #ffffff;
+    border-top: 1px solid #3a4553;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-foot {
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.logo-foot span {
+    color: #febd68;
+    font-size: 0.9rem;
+}
+
+.foot-panel4 {
+    background-color: #0f1111;
+    color: #dddddd;
+    padding: 20px 10px;
+    text-align: center;
+    font-size: 0.78rem;
+}
+
+.pages a {
+    margin: 0 10px;
+}
+
+.pages a:hover {
+    text-decoration: underline;
+}
+
+.copyright {
+    margin-top: 8px;
+    color: #aaaaaa;
+}
+
+/* RESPONSIVE DESIGN (Mobile & Tablet) */
+@media (max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .nav-search {
+        order: 3;
+        width: 100%;
+    }
+
+    .panel {
+        height: auto;
+        padding: 8px 10px;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .box {
+        width: 47%;
+    }
+}
+
+@media (max-width: 550px) {
+    .box {
+        width: 95%;
+    }
+
+    .nav-address,
+    .panel-deals {
+        display: none;
+    }
+}
